@@ -1,0 +1,68 @@
+:root{
+    --pr-color:#048853;
+}
+/* navbar */
+body{
+    font-family: "poppins";
+   
+}
+.navbar-brand{
+    font-size: 20px;
+    font-weight: 700;
+}
+.nav-link{
+    font-size: 16px;
+    font-weight: 400;
+}
+.nav-link-active{
+    font-size: 10px;
+    font-weight: 700;
+}
+.btn-masuk{
+    width: 133px;
+    height: 40px;
+    background-color:#fff;
+    border: none;
+    color: #048853;
+    font-size: 16px;
+    font-weight: 700;
+}
+.btn-daftar{
+    width: 133px;
+    height: 40px;
+    background-color:transparent;
+    border: none;
+    color: #048853;
+    font-size: 16px;
+    font-weight: 400;
+}
+/* navbar end */
+
+/* hero */
+#hero{
+    background: linear-gradient(160deg,var(--pr-color),#000);
+    height: 100vh;
+}
+.text-hero h1{
+    font-size: 50px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 70px;
+}
+.text-hero p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+    color: #fff;
+    width: 80%;
+}
+.btn-lg{
+    width: 237px;
+    height: 70px;
+    background-color: #fff;
+    border: none;
+    color: var(--pr-color);
+    font-size: 16px;
+    font-weight: 700;
+}
+/* hero end */
